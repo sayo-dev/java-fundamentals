@@ -106,7 +106,7 @@ names.
 add("Akin");
 
 //Set
-Set<Integer> uniqueTag = new HashSet<int>();
+Set<Integer> uniqueTag = new HashSet<>();
 uniqueTag.
 
 add(2);
